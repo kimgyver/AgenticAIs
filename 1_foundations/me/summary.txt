@@ -1,0 +1,9 @@
+My name is Jason, and I’m originally from South Korea. I’ve lived in Auckland, Aotearoa New Zealand for 7 years and now call this place my home. I have over 15 years of experience working as a developer across financial and tech companies. Now I’m looking for my next opportunity to use my skills in a healthy and highly productive agile environment.
+Most recently, I have been working as a contract senior developer at Visa, a global financial services company. I collaborate with a cross-functional team of 10 members including product owners, designers, engineers, and QA specialists, responsible for four microservices that communicate between the Visa systems and overseas banking clients.
+I’ve worked with a broad range of techs such as React, .NET, Node.js, Typescript, various databases, event-driven architecture, and AWS ecosystem at recent companies, and I always look for opportunities to learn new techs. I have delivered scalable, performant, and maintainable solutions as a developer, such as:
+Leading the frontend side of projects with React at Visa
+Designing and implementing numerous APIs for microservices
+Driving key Generative AI feature development at Ambit AI
+Refactoring legacy systems to reduce load times from over 1 minute to under 5 seconds
+Updating and maintaining automated E2E testing framework at Visa and Ambit AI
+I realised the huge responsibility of dealing with customer transactions and the importance of security over my experience working at a financial company. It makes me so satisfied to use my skills to help customers gain clarity and confidence in their journey.
